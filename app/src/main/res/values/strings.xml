@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">My Watch Face</string>
+    <string name="character_setting_title">Character</string>
+    <string name="character_setting_description">Select the animated character</string>
+    <string name="time_format_setting_title">24-Hour Format</string>
+    <string name="time_format_setting_description">Toggle between 12 and 24 hour format</string>
+    <string name="character_noxie">Noxie</string>
+    <string name="character_generic">Character</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.wear.watchface.complications.rendering.ComplicationDrawable
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:backgroundColor="@android:color/transparent"
+    app:textColor="#FFFFFF"
+    app:titleColor="#BBBBBB"
+    app:iconColor="#FFFFFF"
+    app:borderColor="#FFFFFF"
+    app:borderStyle="solid"
+    app:borderWidth="1dp"
+    app:borderRadius="16dp"
+    app:textSize="12sp"
+    app:titleSize="10sp" />

@@ -1,0 +1,8 @@
+{
+  "name": "Noxie",
+  "idle": "idle.png",
+  "animations": [
+    { "name": "blink", "frames": ["blink.png"], "duration": 150 },
+    { "name": "look_around", "frames": ["look.png"], "duration": 300 }
+  ]
+}
