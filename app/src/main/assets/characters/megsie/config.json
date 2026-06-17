@@ -1,0 +1,7 @@
+{
+  "name": "Megsie",
+  "idle": "idle.png",
+  "animations": [
+    { "name": "blink", "frames": ["blink.png"], "duration": 150 }
+  ]
+}
